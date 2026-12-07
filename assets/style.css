@@ -380,3 +380,7 @@ h3 {
   align-self: center;
   margin: 0;
 }
+
+#page_five #content p {
+  text-align: justify;
+}
