@@ -24,20 +24,18 @@ How much would this actually affect my everyday life?  Let’s rank them to find
 
 **1. MitID:** 
 
-MitID is the national digital identity and it’s used to access public and banking services and therefore it is imposed by the Danish state. This app it’s owned by the Danish public sector and Finance Denmark. https://www.mitid.dk/en-gb/about-mitid/. If it stopped working I could not log in to my bank or to the portals where I receive official messages, for example about taxes, and many of these services no longer have a paper alternative. I could not access my bank account, so I couldn't approve payments that require identity confirmation (I couldn't pay my rent for example). My alternative would be to go in person to a bank or a citizen service office to get my identity restored, which takes time and may require appointments.
+MitID is the national digital identity and it’s used to access public and banking services and therefore it is imposed by the Danish state. This app it’s owned by the Danish public sector and Finance Denmark (MitID, n.d.). If it stopped working I could not log in to my bank or to the portals where I receive official messages, for example about taxes, and many of these services no longer have a paper alternative. I could not access my bank account, so I couldn't approve payments that require identity confirmation (I couldn't pay my rent for example). My alternative would be to go in person to a bank or a citizen service office to get my identity restored, which takes time and may require appointments.
 
 
 **2. Lunar:**
 
 
- I needed a bank account to receive my salary and SU, and I chose Lunar because it was the quickest and easiest way.  This bank app is operated by Lunar Bank A/S, which is 100% owned by Lunar Group A/S.
-https://www.lunar.app/en/personal/blog/press-releases/lunar-and-soren-kyhl-part-ways  If it stopped working, I would lose access to my money and I won't be able to make any payment through my danish bank account that is my main one. I could use my other card that is connected to my Italian bank account, but since it’s not where I receive my salary and benefits, I probably wouldn’t be able to cover very large expenses, such as the rent for example. In this case, I would probably have to open an account with another bank and sort out how to transfer the money from the old account to the new one.
+ I needed a bank account to receive my salary and SU, and I chose Lunar because it was the quickest and easiest way.  This bank app is operated by Lunar Bank A/S, which is 100% owned by Lunar Group A/S (Lunar, 30/09/2026). If it stopped working, I would lose access to my money and I won't be able to make any payment through my danish bank account that is my main one. I could use my other card that is connected to my Italian bank account, but since it’s not where I receive my salary and benefits, I probably wouldn’t be able to cover very large expenses, such as the rent for example. In this case, I would probably have to open an account with another bank and sort out how to transfer the money from the old account to the new one.
  
 **3. WhatsApp:**
 
 
-This app was chosen by me, since there could be other methods of communication that I could use instead (for example, in Denmark many people use Messenger). However, the choice is partly dictated by context, since it's the simplest and most immediate way to communicate with friends and family in my home country. Now this app it’s owned by Meta Platforms. 
-https://www.whatsapp.com/about  If it stopped working, I could still reach most of my friends and family through Instagram or text messages, but many group chats would be lost.
+This app was chosen by me, since there could be other methods of communication that I could use instead (for example, in Denmark many people use Messenger). However, the choice is partly dictated by context, since it's the simplest and most immediate way to communicate with friends and family in my home country. Now this app it’s owned by Meta Platforms(WhatsApp, n.d.). If it stopped working, I could still reach most of my friends and family through Instagram or text messages, but many group chats would be lost.
  
 **4. Gmail:**
 
@@ -46,22 +44,19 @@ In this case, I believe that the same service can be chosen or imposed depending
 
 
 **5. Planday:**
-This app it’s  imposed on me by my employer. It holds my schedule, contract and payslips, so I would lose the documents that prove my working conditions and income. IIf it stopped working, I would ask my employer for copies by email, keep my own log of hours and confirm shifts with colleagues in a group chat.It is owned by Xero Limited, a publicly traded cloud accounting software company based in New Zealand.
- https://www.planday.com/da/resources/artikler/planday-er-blevet-solgt-til-xero#Om%20os
+This app it’s  imposed on me by my employer. It holds my schedule, contract and payslips, so I would lose the documents that prove my working conditions and income. IIf it stopped working, I would ask my employer for copies by email, keep my own log of hours and confirm shifts with colleagues in a group chat.It is owned by Xero Limited, a publicly traded cloud accounting software company based in New Zealand (Planday, 04/03/2021).
   
 **6. MobilePay:**
 
 
-It isn't strictly necessary in my everyday life, so it's not entirely imposed, but it facilitates payments and exchanging money between friends and other people, and in some places it is the only accepted payment method. Ths app is owned by Vipps MobilePay AS, that is born from the union between Mobilepay, launched in 2013 by Danske Bank, and  Norway's Vipps, launched by DNB bank in 2015. 
-https://vippsmobilepay.com/en-NO/news/vipps-mobilepay-becomes-vipps-across-the-nordics
-https://mobilepay.dk/news/mobilepay-bliver-til-vipps
+It isn't strictly necessary in my everyday life, so it's not entirely imposed, but it facilitates payments and exchanging money between friends and other people, and in some places it is the only accepted payment method. Ths app is owned by Vipps MobilePay AS, that is born from the union between Mobilepay, launched in 2013 by Danske Bank, and  Norway's Vipps, launched by DNB bank in 2015 (MobilePay, 06/10/2026; Vipps MobilePay, 06/10/2026).
+
  
 **7. Rejsekort:**
 
 
-The Rejsekort is imposed by Danish public transport operators, and therefore by the state and regional authorities. I could choose to walk or cycle, but that's not always possible, and in those cases, I have to use this system.
-https://www.rejsekortrejseplan.dk/en-us/our-organisation
- 
+The Rejsekort is imposed by Danish public transport operators, and therefore by the state and regional authorities. I could choose to walk or cycle, but that's not always possible, and in those cases, I have to use this system (Rejsekort & Rejseplan, n.d.). 
+
 **8. Eduroam:**
 
 It's imposed by the university or the place where I'm located, which manages the network and establishes the access conditions. Eduroam, in particular, is a federated service between academic institutions, and the university decides who can access it and with what credentials.
@@ -69,14 +64,13 @@ It's imposed by the university or the place where I'm located, which manages the
 **9. Spotify:**
 
 
-I choose it as entertainment, between other music streaming services. This is a Swedish app  founded in April 2006 by Daniel Ek and Martin Lorentzon.
-https://www.spotify.com/it/about-us/contact/
+I choose it as entertainment, between other music streaming services. This is a Swedish app  founded in April 2006 by Daniel Ek and Martin Lorentzon (Spotify, n.d.).
+
  
 **10. Instagram:**
 
 
-I choose this app among others as entertainment, it is managed by Meta Platforms, a publicly traded company owned by its shareholders and Mark Zuckerberg as CEO.
-https://www.facebook.com/fb-answers/who-owns-meta-platforms/
+I choose this app among others as entertainment, it is managed by Meta Platforms, a publicly traded company owned by its shareholders and Mark Zuckerberg as CEO (Meta, n.d.).
 
 ### Let's dig in a bit deeper
 
