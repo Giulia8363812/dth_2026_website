@@ -4,76 +4,42 @@ const articles = Array.from(document.getElementsByClassName("carouselArt"));
 const btnLeft = document.getElementById("carouselBtnLeft");
 const btnRight = document.getElementById("carouselBtnRight");
 
-let artInFocus;
+let artInFocus = articles.findIndex((article) => {
+  const pageLink = article.querySelector("a[href]");
 
-articles.forEach((art) => {
-  if (!art.classList.contains("outOfFocusArt")) {
-    return (artInFocus = art.dataset.artid);
-  }
+  return (
+    pageLink &&
+    new URL(pageLink.href).searchParams.get("page") === document.body.id
+  );
 });
 
-const featureArt = (i) => {
-  articles.forEach((art) => {
-    if (art.dataset.artid == i) {
-      art.classList.remove("outOfFocusArt");
-      art.classList.add("inFocusArt")
-    } else {
-      art.classList.add("outOfFocusArt");
-      art.classList.remove("inFocusArt")
-    }
+if (artInFocus < 0) {
+  artInFocus = 0;
+}
+
+
+const featureArt = (index) => {
+  articles.forEach((art, i) => {
+    const isFocused = i === index;
+    art.classList.toggle("inFocusArt", isFocused);
+    art.classList.toggle("outOfFocusArt", !isFocused);
   });
+
+  artInFocus = index;
+  btnLeft.disabled = index === 0;
+  btnRight.disabled = index === articles.length - 1;
 };
 
-const moveCarousel = (e, direction) => {
-  console.log(typeof artInFocus);
-  console.log(artInFocus);
-  switch (parseInt(artInFocus)) {
-    case 1:
-      if (direction == "next") {
-        artInFocus = parseInt(artInFocus) + 1;
-        console.log(typeof artInFocus);
-        console.log(artInFocus);
-        artInFocus = artInFocus.toString();
-        featureArt(artInFocus);
-        btnLeft.classList.remove("btnDisabled");
-        btnLeft.removeAttribute("disabled");
-      }
-      break;
-    case 2:
-      if (direction == "prev") {
-        artInFocus = parseInt(artInFocus) - 1;
-        console.log(typeof artInFocus);
-        console.log(artInFocus);
-        artInFocus = artInFocus.toString();
-        e.srcElement.setAttribute("disabled", "");
-        e.srcElement.classList.add("btnDisabled");
-        featureArt(artInFocus);
-      } else if (direction == "next") {
-        artInFocus = parseInt(artInFocus) + 1;
-        console.log(typeof artInFocus);
-        console.log(artInFocus);
-        artInFocus = artInFocus.toString();
-        e.srcElement.setAttribute("disabled", "");
-        e.srcElement.classList.add("btnDisabled");
-        featureArt(artInFocus);
-      }
-      break;
-    case 3:
-      if (direction == "prev") {
-        artInFocus = parseInt(artInFocus) - 1;
-        console.log(typeof artInFocus);
-        console.log(artInFocus);
-        artInFocus = artInFocus.toString();
-        featureArt(artInFocus);
-        btnRight.classList.remove("btnDisabled");
-        btnRight.removeAttribute("disabled");
-      }
-      break;
+const moveCarousel = (direction) => {
+  const nextIndex = artInFocus + direction;
+
+  if (nextIndex >= 0 && nextIndex < articles.length) {
+    featureArt(nextIndex);
   }
 };
 
-// only pages that have a carousel get the buttons wired up
-if (btnLeft && btnRight) {
-  btnLeft.addEventListener("click", (e) => moveCarousel(e, "prev"));
-  btnRight.addEventListener("click", (e) => moveCarousel(e, "next"));
+if (articles.length > 0 && btnLeft && btnRight) {
+  featureArt(artInFocus);
+  btnLeft.addEventListener("click", () => moveCarousel(-1));
+  btnRight.addEventListener("click", () => moveCarousel(1));
 }
