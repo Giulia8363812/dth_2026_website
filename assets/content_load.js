@@ -5,7 +5,7 @@
 // A references section is never counted: that is a headline called "References"
 // (or "Bibliography", "Works cited", "Referencer", "Litteraturliste") and everything under it.
 
-const pageName = new URLSearchParams(window.location.search).get("page") || "page_one";
+const pageName = new URLSearchParams(window.location.search).get("page") || "page_zero";
 const file = "./pages/" + pageName + ".md";
 
 // Give the page an id with its name, so style.css can style one page, e.g. #page_two h2 { ... }

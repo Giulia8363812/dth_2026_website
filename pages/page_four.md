@@ -76,19 +76,18 @@ I choose this app among others as entertainment, it is managed by Meta Platforms
 
 
 **WhatsApp (chosen):**
-WhatsApp was founded in 2009 by Brian Acton and Jan Koum, two former Yahoo employees. Their design principle was a service without advertising (Fortune, 2014).
-For users in the European Region, the service is provided by WhatsApp Ireland Limited, part of Meta, while WhatsApp LLC serves users elsewhere (WhatsApp, n.d.). Transfers of European users' data to the United States were based on the EU-US Data Privacy Framework (WhatsApp, 2024), so Irish/EU and US law apply at the same time. I could not find where the servers physically are.
-The seed funding was $250,000 from friends (Britannica, n.d.), followed by venture capital from Sequoia; the sources I read disagree on the amounts (Fortune, 2014). In 2014 Facebook bought it for $19 billion (Fortune, 2014), so today it is funded by Meta.
+WhatsApp was founded in 2009 by Brian Acton and Jan Koum, two former Yahoo employees. Their design principle was a service without advertising (Fortune, 19/02/2014).
+For users in the European Region, the service is provided by WhatsApp Ireland Limited, part of Meta, while WhatsApp LLC serves users elsewhere (WhatsApp, n.d.). Transfers of European users' data to the United States were based on the EU-US Data Privacy Framework (WhatsApp, n.d.), so Irish/EU and US law apply at the same time. I could not find where the servers physically are.
+The seed funding was $250,000 from friends (Britannica, 9/12/2026), followed by venture capital from Sequoia; the sources I read disagree on the amounts (Fortune, 19/02/2014). In 2014 Facebook bought it for $19 billion (Fortune, 19/02/2014), so today it is funded by Meta.
 
 
-**Lunar (chosen):** Lunar was founded in 2015 by Ken Villum Klausen and started as a personal finance management app, before getting a banking licence in 2019 (Fintech Futures, n.d.; Lex, n.d.). One database also lists a second founder, Peter Andreasen (The Company Check, n.d.), which I could not confirm elsewhere. 
+**Lunar (chosen):** Lunar was founded in 2015 by Ken Villum Klausen and started as a personal finance management app, before getting a banking licence in 2019 (Fintech Futures, 27/10/2020; Lex, n.d.). Onw website also lists a second founder, Peter Andreasen, which I could not confirm elsewhere. 
 Lunar Bank A/S is a Danish bank with a licence from the Danish Financial Supervisory Authority, owned by Lunar Group A/S (Lex, n.d.), so Danish and EU banking law apply. I could not find where its data is hosted. 
-Venture investors, including Seed Capital, Greyhound Capital and Socii Capital in early rounds (Retail Banker International, n.d.-a), a later round led by Heartland with Kinnevik and Tencent (Retail Banker International, n.d.-b), and Chr. Augustinus Fabrikker since 2019 (Augustinus Fabrikker, n.d.). Investors expect growth, which may explain the paid subscriptions.
+Venture investors, including Seed Capital, Greyhound Capital and Socii Capital in early rounds, a later round led by Heartland with Kinnevik and Tencent (Retail Banker International, 13/07/2021), and Chr. Augustinus Fabrikker since 2019 (Augustinus Fabrikker, n.d.). Investors expect growth, which may explain the paid subscriptions.
 
 **MitID (imposed):**
 MitID was designed by a partnership between the Danish public sector (the Agency for Digital Government, representing the state, regions and municipalities) and the banks, represented by Finance Denmark, and this partnership is its sole owner (MitID, n.d.).
-It is Danish-owned, but built and operated by Nets (Folketinget, n.d.). In 2024 the eID business, including the operation of MitID, was reported sold to IN Groupe, while ownership stayed with the partnership (SecurityWorldMarket, 2024). I could not find where its servers are, or which law covers an operator based abroad.
-The state and the banks jointly, as contract holders (Folketinget, n.d.). It is free for citizens (MitID, n.d.), while service providers pay per authentication request  I could not extract a reliable total cost from the parliamentary documents.
+It is Danish-owned, but built and operated by Nets; in 2024 the eID business, including the operation of MitID, was reported sold to IN Groupe, while ownership stayed with the partnership (SecurityWorldMarket, 04/11/2024). I could not find where its servers are, or which law covers an operator based abroad. The state and the banks collaborated, as contract holders. It is free for citizens (MitID, n.d.), while service providers pay per authentication request  I could not extract a reliable total cost from the parliamentary documents.
 
 
 
